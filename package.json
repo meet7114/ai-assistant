@@ -1,7 +1,7 @@
 {
-  "name": "ai-smart-study-assistant",
+  "name": "ai-assistant-chatbot",
   "version": "1.0.0",
-  "description": "AI Smart Study Assistant Chatbot - A production-ready chatbot for students",
+  "description": "AI Assistant Chatbot - A production-ready chatbot powered by Generative AI",
   "main": "backend/server.js",
   "scripts": {
     "start": "node backend/server.js",
@@ -14,8 +14,8 @@
     "openai",
     "mongodb",
     "express",
-    "study",
-    "assistant"
+    "assistant",
+    "generative-ai"
   ],
   "author": "Your Name",
   "license": "MIT",

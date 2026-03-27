@@ -29,7 +29,7 @@ app.use('/api/chat', chatRoutes);
 app.get('/api/health', (req, res) => {
   res.status(200).json({
     success: true,
-    message: 'AI Smart Study Assistant API is running',
+    message: 'AI Assistant API is running',
     timestamp: new Date().toISOString()
   });
 });
@@ -38,7 +38,7 @@ app.get('/api/health', (req, res) => {
 app.get('/', (req, res) => {
   res.json({
     success: true,
-    message: 'Welcome to AI Smart Study Assistant',
+    message: 'Welcome to AI Assistant',
     version: '1.0.0',
     endpoints: {
       health: '/api/health',
@@ -79,7 +79,7 @@ app.use((err, req, res, next) => {
 // Start server
 const PORT = process.env.PORT || 5000;
 const server = app.listen(PORT, () => {
-  console.log(`\n🚀 AI Smart Study Assistant Server Running`);
+  console.log(`\n🚀 AI Assistant Server Running`);
   console.log(`📡 Port: ${PORT}`);
   console.log(`🌐 Environment: ${process.env.NODE_ENV || 'development'}`);
   console.log(`🔗 URL: http://localhost:${PORT}\n`);

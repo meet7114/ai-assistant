@@ -197,7 +197,7 @@ const showWelcomeMessage = () => {
                 <i class="fas fa-brain"></i>
             </div>
             <h1>How can I help you today?</h1>
-            <p>Ask me anything about your studies, homework, or any topic you'd like to learn about.</p>
+            <p>Ask me anything - I can help with coding, writing, analysis, answering questions, and much more.</p>
             <div class="quick-prompts">
                 <button class="prompt-btn" onclick="askSuggestion('Explain quantum computing in simple terms')">
                     <i class="fas fa-atom"></i>

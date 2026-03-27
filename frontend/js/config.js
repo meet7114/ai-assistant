@@ -1,7 +1,7 @@
 // API Configuration
-// Development: 'http://localhost:5000/api'
-// Production: 'https://your-render-backend-url.onrender.com/api'
-const API_BASE_URL = 'http://localhost:5000/api';
+// For Production: Replace with your Render backend URL
+const API_BASE_URL = 'https://your-backend.onrender.com/api';
+// For Local: 'http://localhost:5000/api'
 
 // Helper function to get API URL
 const getApiUrl = (endpoint) => {

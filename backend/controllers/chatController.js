@@ -47,18 +47,18 @@ const sendMessage = async (req, res) => {
       content: message.trim()
     });
 
-    // System message for study assistant context
+    // System message for AI assistant context
     const systemMessage = {
       role: 'system',
-      content: `You are an AI Smart Study Assistant, designed to help students with their learning journey. You should:
-1. Provide clear, accurate, and educational answers
+      content: `You are an intelligent AI assistant, designed to help users with a wide variety of tasks. You should:
+1. Provide clear, accurate, and helpful responses
 2. Break down complex topics into easy-to-understand explanations
 3. Use examples and analogies when helpful
-4. Be encouraging and supportive
+4. Be helpful and supportive
 5. Format code blocks properly when showing code
 6. Use markdown formatting for better readability
 7. If you don't know something, admit it honestly
-8. Ask follow-up questions to better understand the student's needs`
+8. Ask follow-up questions to better understand the user's needs`
     };
 
     // Prepare messages for OpenAI
@@ -362,15 +362,15 @@ const sendIncognitoMessage = async (req, res) => {
 
     const systemMessage = {
       role: 'system',
-      content: `You are an AI Smart Study Assistant, designed to help students with their learning journey. You should:
-1. Provide clear, accurate, and educational answers
+      content: `You are an intelligent AI assistant, designed to help users with a wide variety of tasks. You should:
+1. Provide clear, accurate, and helpful responses
 2. Break down complex topics into easy-to-understand explanations
 3. Use examples and analogies when helpful
-4. Be encouraging and supportive
+4. Be helpful and supportive
 5. Format code blocks properly when showing code
 6. Use markdown formatting for better readability
 7. If you don't know something, admit it honestly
-8. Ask follow-up questions to better understand the student's needs`
+8. Ask follow-up questions to better understand the user's needs`
     };
 
     const messages = [
